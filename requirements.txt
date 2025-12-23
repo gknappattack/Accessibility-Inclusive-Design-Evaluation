@@ -298,7 +298,7 @@ keyring==25.7.0
 keyrings.google-artifactregistry-auth==1.1.2
 kiwisolver==1.4.9
 langchain==1.1.2
-langchain-core==1.1.1
+langchain-core==1.2.5
 langgraph==1.0.4
 langgraph-checkpoint==3.0.1
 langgraph-prebuilt==1.0.5
