@@ -439,7 +439,7 @@ peewee==3.18.3
 peft==0.18.0
 pexpect==4.9.0
 pickleshare==0.7.5
-pillow==11.3.0
+pillow==12.1.1
 platformdirs==4.5.1
 plotly==5.24.1
 plotnine==0.14.5
